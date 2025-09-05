@@ -5,7 +5,7 @@
 }
 
 :root {
-    --text-color: #ffffff;
+    --text-color: #ff0000;
     --bg-url: url(./assets/bg-mobile.jpg);
     --stroke-color: rgba(255, 255, 255, 0.5);
     --surface-color: rgba(77, 232, 136, 0.696);
@@ -16,7 +16,7 @@
 }
 
 .light {
-    --text-color: #000000;
+    --text-color: #0084ff;
     --bg-url: url(./assets/bg-mobile-light.jpg);
     --stroke-color: rgba(0, 0, 0, 0.5);
     --surface-color: rgba(25, 199, 31, 0.05);
